@@ -1,0 +1,64 @@
+canonical_identifier: bkk:krp/KR3f0003/v1
+canonical_location: https://kanripo.org/bkk/KR3f0003/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 六經天文編
+  date: '2015-08-24 23:09:06.788755'
+  source:
+    repository: kanripo
+    path: KR3f0003
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0003_000.yaml, hash: 'sha256:575822011e1ca10573fac62ed8d236f65d2756f37982dff32e92de43033b138a'}
+  - {seq: 1, filename: KR3f0003_001.yaml, hash: 'sha256:ef8e16e6544632629a4f98121e34ac8f7b6c6ca71487dc6711d663be02ba8f55'}
+  - {seq: 2, filename: KR3f0003_002.yaml, hash: 'sha256:617f431f636a87422daa1359e02e6dcc714544c13707d6a22c38a48646bab365'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0003_000.markers.yaml, hash: 'sha256:ff5a58757a7b2e2120cf100bd15cdc53aac2e51b03929dfef744959368bc5427'}
+  - {seq: 1, role: markers, filename: assets/KR3f0003_001.markers.yaml, hash: 'sha256:132cd4e1b25c27d77091cc44f730d13f921f8d96ad58e55d0f55d035121c54f8'}
+  - {seq: 2, role: markers, filename: assets/KR3f0003_002.markers.yaml, hash: 'sha256:ac117ac426cb2f005684087fef0a4799e26e6faf8d0b7f11727ddd7352b6554b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0003_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 433
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0003_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 26568
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3f0003_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 26854
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:8879431c71cbcccb700a8def4c6a8e410c5047e56dd57b0a94ce54d40539bec7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

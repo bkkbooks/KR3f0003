@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR3f0003/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR3f0003/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 六經天文編
+  date: '2015-08-24 23:09:06.788755'
+  source:
+    repository: kanripo
+    path: KR3f0003
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0003_000-WYG.yaml, hash: 'sha256:f562f2f79cea185108e82888ef209b471b9b5fb8c793334a551d162fff40cb6c'}
+  - {seq: 1, filename: KR3f0003_001-WYG.yaml, hash: 'sha256:a8272bcf533fa7870daf62e87ead7c738ea9edf4ae817efa4fc2d1d377f67086'}
+  - {seq: 2, filename: KR3f0003_002-WYG.yaml, hash: 'sha256:ca557c20775400f39b804885b9cfb523d4d3e62d97bd173ea4c4ce56dc4420df'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0003_000-WYG.markers.yaml, hash: 'sha256:5d9a1621602d25ac454d7d97c660ab111b321f0e82c6684a346da58b6a7ee536'}
+  - {seq: 1, role: markers, filename: assets/KR3f0003_001-WYG.markers.yaml, hash: 'sha256:ef1338942991b7299e6f560d4c22a8c1bc3d5f4db7517efbfdc304a21a661e7d'}
+  - {seq: 2, role: markers, filename: assets/KR3f0003_002-WYG.markers.yaml, hash: 'sha256:ff9317f8bafd1ebf9fe75eb7f72ce2e136f7e3c58945ccbd707c5a41c03d3dd8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0003_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 433
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3f0003_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 26568
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3f0003_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 26854
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:00528fbdc4ebd7ef09f0ade038ed440492ea8113287b647ada04863817cd5cfc
